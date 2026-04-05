@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Local Life Advisor</string>
+
+    <string name="nav_back">Back</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_timeline">Timeline</string>
+    <string name="nav_privacy">Privacy</string>
+    <string name="nav_permissions">Permissions</string>
+
+    <string name="onboarding_title_1">Your local advisor</string>
+    <string name="onboarding_body_1">We help you notice patterns in digital habits: notifications, screen time, late-night use, and battery signals.</string>
+    <string name="onboarding_title_2">On-device only</string>
+    <string name="onboarding_body_2">No cloud, no analytics SDKs, no crash reporters. Data stays on your phone — processing is fully local.</string>
+    <string name="onboarding_title_3">Metadata, not content</string>
+    <string name="onboarding_body_3">We do not read message text, notification bodies, photos, or files. For this MVP we use aggregates and metadata (app package, time, duration).</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_configure_access">Set up access</string>
+
+    <string name="permissions_title">Data access</string>
+    <string name="permissions_subtitle">Enable sources for more accurate insights. Without access the app still runs in a limited mode.</string>
+    <string name="permission_usage_title">Usage stats</string>
+    <string name="permission_usage_desc">Needed to see which apps were opened and how long they stayed in the foreground.</string>
+    <string name="permission_notifications_title">Notification listener</string>
+    <string name="permission_notifications_desc">Counts notifications and the source package — notification text is not stored.</string>
+    <string name="permission_battery_title">Battery</string>
+    <string name="permission_battery_desc">Level, charging state, and temperature from system signals (no special permission on most devices).</string>
+    <string name="permission_open_settings">Open settings</string>
+    <string name="permission_granted">Granted</string>
+    <string name="permission_not_granted">Not granted</string>
+    <string name="permissions_to_home">Continue to home</string>
+
+    <string name="home_title">Today</string>
+    <string name="home_summary_title">Daily summary</string>
+    <string name="home_insights_title">Insights</string>
+    <string name="home_empty_summary">Not much data yet. Grant permissions and wait for background collection (up to ~1 hour), or check back later.</string>
+    <string name="home_screen_time">Screen time</string>
+    <string name="home_notifications">Notifications</string>
+    <string name="home_battery_samples">Battery samples</string>
+    <string name="home_minutes">%1$d min</string>
+    <string name="home_top_apps">Top apps</string>
+    <string name="home_no_insights">No insights yet — collect a few events or review permissions.</string>
+    <string name="home_partial_permissions">Some sources are off or missing access — insights will be incomplete.</string>
+
+    <string name="insight_severity">Severity: %1$s</string>
+    <string name="insight_action">What to try</string>
+    <string name="insight_explain_local">Explain locally (stub)</string>
+    <string name="insight_llm_placeholder">Text from a local model will appear here. For now this is an offline template.</string>
+
+    <string name="timeline_title">Timeline</string>
+    <string name="timeline_filter_all">All</string>
+    <string name="timeline_empty">No events for this day.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_sources">Data sources</string>
+    <string name="settings_usage_toggle">Collect usage statistics</string>
+    <string name="settings_notifications_toggle">Track notifications (listener)</string>
+    <string name="settings_battery_toggle">Collect battery signals</string>
+    <string name="settings_calendar_toggle">Calendar (stub, off)</string>
+    <string name="settings_debug">Debug mode</string>
+    <string name="settings_clear_db">Clear local database</string>
+    <string name="settings_clear_confirm_title">Delete all local data?</string>
+    <string name="settings_clear_confirm_body">Events, insights, and summaries will be removed from the device. This cannot be undone.</string>
+    <string name="settings_clear_confirm_yes">Delete</string>
+    <string name="settings_clear_confirm_no">Cancel</string>
+
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_body">Local Life Advisor does not make network requests, embed third-party analytics SDKs, or send crash reports. Events and insights are stored locally in a Room database on your device. You can turn off data sources or clear the database at any time.</string>
+    <string name="privacy_collected_title">What we consider</string>
+    <string name="privacy_collected_usage">Usage stats: app package, open times, estimated session duration.</string>
+    <string name="privacy_collected_notifications">Notifications: time, source package, channel id when available. Notification text is not saved.</string>
+    <string name="privacy_collected_battery">Battery: level, charging state, temperature / thermal status when the system exposes them.</string>
+</resources>
